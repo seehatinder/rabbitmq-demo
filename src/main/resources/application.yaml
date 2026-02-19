@@ -7,3 +7,18 @@ spring:
     username: guest
     password: guest
     virtual-host: /
+    listener:
+      simple:
+        acknowledge-mode: manual
+        prefetch: 1
+        concurrency: 3
+        max-concurrency: 10
+
+logging:
+  level:
+    root: info
+    com.sample.rabitmqdemo: debug
+    org:
+      springframework:
+        amqp: debug
+
